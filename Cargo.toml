@@ -1,0 +1,15 @@
+[package]
+name = "rustgraph"
+version = "0.1.0"
+edition = "2024"
+description = "Generate dependency graphs for Rust projects"
+license = "MIT"
+
+[dependencies]
+tree-sitter = "0.23"
+tree-sitter-rust = "0.23"
+petgraph = "0.7"
+walkdir = "2.5"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
